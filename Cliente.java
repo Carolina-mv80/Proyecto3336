@@ -11,6 +11,7 @@ public class Cliente {
     }
 
     //Creacion del constructor con parámetros - publico
+    //Creacion del constructor con parámetros - publico ccomentario 2
 
 
     public Cliente(String CodCliente, String NomCliente, String CedCliente)
