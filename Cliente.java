@@ -4,6 +4,7 @@ public class Cliente {
     private String CedCliente;
 
     //Creacion del costrucctor - público - sin parámetros
+     //Creacion del costrucctor - público - sin parámetros comentario nueva
     public Cliente()
     {
 
